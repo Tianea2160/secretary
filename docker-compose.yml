@@ -20,7 +20,7 @@ services:
       retries: 10
 
   langfuse-worker:
-    image: docker.io/langfuse/langfuse-worker:3
+    image: docker.io/langfuse/langfuse-worker:4
     container_name: secretary-langfuse-worker
     restart: always
     depends_on: &langfuse-depends-on
